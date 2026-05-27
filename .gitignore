@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.vscode/
+
+# Dataset and downloaded training data
+image-processing-lab/dataset/
+image-processing-lab/motorcycle/
+image-processing-lab/data/
+
+# Saved model files
+*.pth
+*.pt
